@@ -12,7 +12,11 @@ The controls work as follow:
 Note: a logic connection can only be made from a input to output or vise versa, and can not connect with itself.
 
 -Click and hold on an empty space and start dragging to select multiple logic gates.
-When selected the user can press DELETE to remove the gates.
+When selected:
+-press DELETE to remove the gates.
+-press c to copy selected gates
+-press v to paste selected gates
+
 Note: more functionallity will be added later on.
 
 -When items are selected click on an empty space to undo the selection.
