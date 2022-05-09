@@ -13,9 +13,9 @@ Note: a logic connection can only be made from a input to output or vise versa, 
 
 -Click and hold on an empty space and start dragging to select multiple logic gates.
 When selected:
--press DELETE to remove the gates.
--press c to copy selected gates.
--press v to paste selected gates.
+* press DELETE to remove the gates.
+* press c to copy selected gates.
+* press v to paste selected gates.
 
 Note: more functionallity will be added later on.
 
