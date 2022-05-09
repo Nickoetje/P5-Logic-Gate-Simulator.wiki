@@ -1,0 +1,18 @@
+Welcome to the P5-Logic-Gate-Simulator wiki!
+
+The controls work as follow:
+
+-Drag a logic gate from the green hud into the white working space to add a logic gate.
+
+-Click onto the gate and hold to move it around.
+
+-Double click the switch gate to turn it off and on.
+
+-Click onto a logic gate joint and start dragging to create a connection, and release onto another joint to apply the connection.
+Note: a logic connection can only be made from a input to output or vise versa, and can not connect with itself.
+
+-Click and hold on an empty space and start dragging to select multiple logic gates.
+When selected the user can press DELETE to remove the gates.
+Note: more functionallity will be added later on.
+
+-When items are selected click on an empty space to undo the selection.
